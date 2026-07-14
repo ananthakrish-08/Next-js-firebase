@@ -11,13 +11,14 @@ export default function Home() {
     setcounter(counter-1)
   }
   return (
-    <div className="">
-      <div className="flex flex-row justify-center gap-10 pt-10">
-        <button className="text-4xl pt-3 px-2 bg-green-700" onClick={clickplus}>+</button>
-        <button className="text-4xl bg-green-700 px-4 py-3" onClick={clickmin}>-</button>
+    
+    <div className="flex flex-col justify-center items-center">
+      <div className="flex flex-row  gap-30 pt-20">
+        <button className="text-lg rounded shadow-lg shadow-gray-600 size-10 bg-amber-300" onClick={clickplus}>+</button>
+        <button className="text-lg rounded shadow-lg px-1 shadow-gray-600 size-10 bg-amber-300" onClick={clickmin}>-</button>
       </div>
       <br />
-      <div className="flex justify-center">
+      <div className="flex ">
         <div> <label htmlFor="">counter: </label>{counter}</div>
       </div>
     </div>
