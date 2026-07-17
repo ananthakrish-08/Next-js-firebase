@@ -10,16 +10,27 @@ export default function Home() {
   function clickmin() {
     setcounter(counter-1)
   }
+  function resetcounter() {
+    setcounter(0)
+  }
   return (
-    
-    <div className="flex flex-col justify-center items-center">
-      <div className="flex flex-row  gap-30 pt-20">
-        <button className="text-lg rounded shadow-lg shadow-gray-600 size-10 bg-amber-300" onClick={clickplus}>+</button>
-        <button className="text-lg rounded shadow-lg px-1 shadow-gray-600 size-10 bg-amber-300" onClick={clickmin}>-</button>
+    <div className="flex flex-col items-center gap-20 pt-40 dark:text-white">
+      <div>
+        <h1 className="font-bold text-3xl">Counter APP</h1>
       </div>
-      <br />
-      <div className="flex ">
-        <div> <label htmlFor="">counter: </label>{counter}</div>
+      <div className="font-bold text-2xl">
+        {counter}
+      </div>
+      <div className="flex flex-row justify-between gap-10">
+        <button className="size-15 rounded-full text-lg text-white font-bold cursor-pointer bg-green-500 shadow-lg shadow-gray-600" onClick={clickplus}>
+          +
+        </button>
+        <button className="size-15 rounded-full text-lg text-white font-bold cursor-pointer bg-red-500 shadow-lg shadow-gray-600" onClick={clickmin}>
+          -
+        </button>
+      </div>
+      <div>
+        <button className="bg-sky-500 p-2 rounded-lg shadow-lg shadow-gray-500 cursor-pointer" onClick={resetcounter}> Reset </button>
       </div>
     </div>
   );
